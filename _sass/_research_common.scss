@@ -88,7 +88,8 @@
 
 .headline {
   text-align: left;
-  font-family: Mabry Pro Bold;
+  font-family: Inter;
+  font-weight: 700;
   font-size: 60px;
   letter-spacing: -0.02em;
   color: white;
@@ -111,7 +112,8 @@
 .subheadline {
   padding-top: 32px;
   text-align: left;
-  font-family: Mabry Pro;
+  font-family: Inter;
+  font-weight: 400;
   font-size: 20px;
   line-height: 24px;
   letter-spacing: -0.02em;
@@ -175,14 +177,16 @@
 
 .primary-header {
   text-align: left;
-  font-family: Mabry Pro Bold;
+  font-family: Inter;
+  font-weight: 700;
   font-size: 40px;
   letter-spacing: -0.02em;
   color: black;
 }
 
 .secondary-header {
-  font-family: Mabry Pro;
+  font-family: Inter;
+  font-weight: 400;
   font-size: 20px;
   line-height: 23px;
   letter-spacing: -0.02em;
