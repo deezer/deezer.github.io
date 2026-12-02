@@ -3,7 +3,7 @@ layout: post
 title: "Scalable Music Cover Retrieval Using Lyrics-Aligned Audio Embeddings"
 date: 2026-03-26 18:00:00 +0200
 category: Publication
-author: eepure
+author: jaffolter
 readtime: 1
 domains: 
  - MIR
