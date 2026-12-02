@@ -4,6 +4,6 @@ firstname: Clémence
 lastname: Vast
 fullname: Clémence Vast
 position: Machine Learning Engineer
-picture: clemence.jpg
+picture: clemencev.jpg
 active: true
 ---
