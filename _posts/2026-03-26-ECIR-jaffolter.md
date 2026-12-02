@@ -8,6 +8,7 @@ readtime: 1
 domains: 
  - MIR
 people:
+ - jaffolter
  - eepure
  - gmeseguerbrocal
  - bmartin
