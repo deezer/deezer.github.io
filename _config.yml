@@ -55,6 +55,9 @@ team:
   - lbriand
   - gcortes
   - czimmerlin
+  - jaffolter
+  - emancini
+  - tsesmat
 
 defaults:
   - scope:
