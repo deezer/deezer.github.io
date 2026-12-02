@@ -3,9 +3,12 @@ layout: post
 title: "Flow Moods: Recommending Music by Moods on Deezer"
 date: 2022-07-01 10:10:10 +0200
 category: Publication
-author: gsalhagalvan
+author: tbontempelli
 readtime: 6
 people:
+ - tbontempelli
+ - bchapus
+ - frigaud
  - gsalhagalvan
 publication_type: conference
 publication_title: "Flow Moods: Recommending Music by Moods on Deezer"

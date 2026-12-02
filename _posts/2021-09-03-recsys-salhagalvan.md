@@ -8,6 +8,7 @@ readtime: 5
 people:
  - gsalhagalvan
  - rhennequin
+ - bchapus
  - vatran
 publication_type: conference
 publication_title: "Cold Start Similar Artists Ranking with Gravity-Inspired Graph Autoencoders"

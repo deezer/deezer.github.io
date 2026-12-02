@@ -7,6 +7,9 @@ author: lbriand
 readtime: 5
 people:
  - lbriand
+ - tbontempelli
+ - frigaud
+ - bchapus
  - gsalhagalvan
 publication_type: conference
 publication_title: "Let’s Get It Started: Fostering the Discoverability of New Releases on Deezer"
