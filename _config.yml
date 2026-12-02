@@ -58,6 +58,7 @@ team:
   - jaffolter
   - emancini
   - tsesmat
+  - cvast
 
 defaults:
   - scope:

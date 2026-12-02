@@ -8,6 +8,7 @@ author: mdelcluze
 readtime: 5
 people:
  - mdelcluze
+ - cvast
  - wbendada
  - lbriand
 publication_type: conference
